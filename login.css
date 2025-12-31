@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 70%;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.container{
+    height: 350px;
+    width: 350px;
+    position: relative;
+    top: 150px;
+    left: 900px;
+    border-radius: 4px;
+     box-shadow: 3px 3px 5px 5px gray;
+    
+}
+.username>input{
+    height: 50px;
+    width: 320px;
+    padding: 20px;
+    margin: 13px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 15px;
+
+}
+.username>input::placeholder{
+    font-size: 17px;
+    color: gray;
+}
+.button>button{
+    height: 40px;
+    width: 320px;
+    margin: 13px;
+    border: none;
+    background-color: blue;
+    font-size: 20px;
+    color: white;
+    font-weight:bold;
+    border-radius: 5px;
+}
+.button>button:hover{
+    transform: scale(1.03);
+}
+.btn>button{
+  border: none;
+  background-color: white;
+  color: blue;
+  position: relative;
+  top: -10px;
+  left: 120px;
+  font-size: 15px;
+}
+hr{
+    width: 320px;
+    position: relative;
+    margin-left: 13px;
+}
+.createnew> a>button{
+    height: 40px;
+    width: 180px;
+    margin: 13px;
+    border: none;
+    background-color:green;
+    font-size: 17px;
+    color: white;
+    font-weight:bold;
+    border-radius: 5px;
+    position: relative;
+    left: 70px;
+}
+.createnew>button:hover{
+    transform: scale(1.03);
+}
+.mainheading {
+    position: relative;
+    top: -120px;
+    left: 200px;
+}
+.mainheading >h1{
+  font-size: 50px;
+  color: blue;
+}
+.paragraph{
+    position: relative;
+    left: 905px;
+    top: 60px;
+}

@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 70%;
+}
+.mainheading {
+  position: relative;
+  top: 30px;
+  left: 660px;
+  font-size: 22px;
+  color: rgb(15, 77, 201);
+}
+.heading > h2 {
+  position: relative;
+  top: 10px;
+  left: 72px;
+}
+.heading > p {
+  position: relative;
+  top: 10px;
+  left: 120px;
+}
+.container {
+  height: 550px;
+  width: 416px;
+  border-radius: 5px;
+  position: relative;
+  top: 50px;
+  background-color: white;
+  left: 550px;
+  box-shadow: 3px 3px 5px 5px gray;
+}
+.names > input {
+  height: 35px;
+  width: 189px;
+  padding-left: 10px;
+  margin: 8px;
+  margin-top: 20px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  font-size: 15px;
+}
+.names > input::placeholder {
+  font-size: 15px;
+}
+.dob > label {
+  margin-left: 8px;
+}
+.dob > select {
+  height: 35px;
+  margin: 9px;
+  border: 1px solid gray;
+  border-radius: 4px;
+}
+.gender > input {
+  margin-left: 10px;
+}
+.gender > label {
+  margin-left: 15px;
+  font-size: 17px;
+}
+.mob > input {
+  height: 35px;
+  width: 395px;
+  padding-left: 20px;
+  margin-left: 10px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  font-size: 15px;
+}
+.paragraph > p {
+  position: relative;
+  top: 10px;
+  margin-left: 10px;
+  font-size: 13px;
+  color: grey;
+}
+.button > button {
+  position: relative;
+  left: 130px;
+  top: 15px;
+  height: 30px;
+  width: 150px;
+  border-radius: 5px;
+  font-size: 17px;
+  border: none;
+  font-weight: bold;
+  color: white;
+  background-color: green;
+}
+.button > button:hover {
+  transform: scale(1.05);
+}
+
+#btn {
+  position: relative;
+  left: 95px;
+  top: 25px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: #1877f2;
+  text-decoration: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+hr{
+  width: 370px;
+  margin-left: 23px;
+
+}
